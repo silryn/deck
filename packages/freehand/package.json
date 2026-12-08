@@ -1,0 +1,11 @@
+{
+  "name": "freehand",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --open --remote",
+    "build": "slidev build",
+    "build-base": "slidev build --out ../../dist/freehand --base /freehand/",
+    "export": "slidev export --with-clicks --per-slide --wait-until none"
+  }
+}

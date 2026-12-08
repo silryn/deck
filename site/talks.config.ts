@@ -21,6 +21,15 @@ export interface Talk {
 
 export const talks: Talk[] = [
   {
+    slug: 'freehand',
+    title: 'Freehand: The Bitter Lesson Comes to Agent Harnesses',
+    date: '2026-12-08',
+    venue: 'Paper reading · English',
+    description:
+      'What if the best agent harness decides the least? Evidence from five domains, three frontier model families, and 191 evaluation rounds.',
+    tags: ['ai', 'agents', 'harness', 'english'],
+  },
+  {
     slug: 'cve-landscape',
     title: 'The CVE Landscape',
     date: '2026-11-10',
